@@ -85,13 +85,13 @@
   <meta name="route-pattern" content="/:user_id/:repository/raw/*name(/*path)" data-turbo-transient>
   <meta name="route-controller" content="blob" data-turbo-transient>
   <meta name="route-action" content="raw" data-turbo-transient>
-  <meta name="fetch-nonce" content="v2:67270c25-a21f-1ff6-d62c-0c69be30e988">
+  <meta name="fetch-nonce" content="v2:4b7fb728-d084-a2be-c41c-dcd68983c5ff">
 
     
   <meta name="current-catalog-service-hash" content="f3abb0cc802f3d7b95fc8762b94bdcb13bf39634c40c357301c4aa1d67a256fb">
 
 
-  <meta name="request-id" content="2420:31D039:33C319F:3D9CC56:6B35AFE9" data-turbo-transient="true" /><meta name="html-safe-nonce" content="0ac3dc90589f5396aa2123d0826a55e5a56b53763b0a9457fcfc17cacef055fd" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjI0MjA6MzFEMDM5OjMzQzMxOUY6M0Q5Q0M1Njo2QjM1QUZFOSIsInZpc2l0b3JfaWQiOiI0NjEyNDQ4OTY5NjI2NTk1MzA1IiwicmVnaW9uX2VkZ2UiOiJpYWQiLCJyZWdpb25fcmVuZGVyIjoiZWFzdHVzMyJ9" data-turbo-transient="true" /><meta name="visitor-hmac" content="93b6a9ad24182350049508d5a9edd7bb71491bb41a9127b53ee32b7c3ddf7c88" data-turbo-transient="true" />
+  <meta name="request-id" content="7058:3958EA:92B0C3:A88C63:6B36270A" data-turbo-transient="true" /><meta name="html-safe-nonce" content="c4158493a7a5b229f7037f88d9e7858ef4f42ad7de9250dbc8d8228f610e98e2" data-turbo-transient="true" /><meta name="visitor-payload" content="eyJyZWZlcnJlciI6bnVsbCwicmVxdWVzdF9pZCI6IjcwNTg6Mzk1OEVBOjkyQjBDMzpBODhDNjM6NkIzNjI3MEEiLCJ2aXNpdG9yX2lkIjoiODEyNDIwNDc4OTk0NTIxNDczMCIsInJlZ2lvbl9lZGdlIjoiaWFkIiwicmVnaW9uX3JlbmRlciI6ImVhc3R1czMifQ==" data-turbo-transient="true" /><meta name="visitor-hmac" content="9f0431b1a1286915cf6cf00d8e04a6fd0dea67658d429b4c213e95d56fbfc677" data-turbo-transient="true" />
 
 
     <meta name="hovercard-subject-tag" content="repository:630241499" data-turbo-transient>
@@ -289,10 +289,10 @@
           <span class="js-stale-session-flash-signed-out" hidden>You signed out in another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
           <span class="js-stale-session-flash-switched" hidden>You switched accounts on another tab or window. <a class="Link--inTextBlock" href="">Reload</a> to refresh your session.</span>
 
-    <button id="icon-button-9e7666da-107d-4c24-b0b3-c6cc2a74b1d9" aria-labelledby="tooltip-38380e81-7ccf-4e2d-99ae-6e1eef5cd5bd" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
+    <button id="icon-button-e659ac92-78bd-4c72-a992-7e876786248f" aria-labelledby="tooltip-511f88be-8163-4062-b323-3d1c117c4b6e" type="button" data-view-component="true" class="Button Button--iconOnly Button--invisible Button--medium flash-close js-flash-close">  <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x Button-visual">
     <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
 </svg>
-</button><tool-tip id="tooltip-38380e81-7ccf-4e2d-99ae-6e1eef5cd5bd" for="icon-button-9e7666da-107d-4c24-b0b3-c6cc2a74b1d9" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
+</button><tool-tip id="tooltip-511f88be-8163-4062-b323-3d1c117c4b6e" for="icon-button-e659ac92-78bd-4c72-a992-7e876786248f" popover="manual" data-direction="s" data-type="label" data-view-component="true" class="sr-only position-absolute">Dismiss alert</tool-tip>
 
 
   
@@ -419,7 +419,7 @@
     <ghcc-consent id="ghcc" class="position-fixed bottom-0 left-0" style="z-index: 999999"
       data-locale="en"
       data-initial-cookie-consent-allowed=""
-      data-cookie-consent-required="true"
+      data-cookie-consent-required="false"
     ></ghcc-consent>
 
 
